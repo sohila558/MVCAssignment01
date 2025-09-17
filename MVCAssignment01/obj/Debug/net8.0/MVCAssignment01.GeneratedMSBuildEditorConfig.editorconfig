@@ -17,33 +17,33 @@ build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = MVCAssignment01
 build_property.RootNamespace = MVCAssignment01
-build_property.ProjectDir = C:\Users\Mahmoud Rayan\source\repos\MVCAssignment01\MVCAssignment01\
+build_property.ProjectDir = D:\route backend .net\MVC\Session 02\Demo\MVCAssignment01\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 8.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = C:\Users\Mahmoud Rayan\source\repos\MVCAssignment01\MVCAssignment01
+build_property.MSBuildProjectDirectory = D:\route backend .net\MVC\Session 02\Demo\MVCAssignment01
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 8.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/Mahmoud Rayan/source/repos/MVCAssignment01/MVCAssignment01/Views/Home/AboutUs.cshtml]
+[D:/route backend .net/MVC/Session 02/Demo/MVCAssignment01/Views/Home/AboutUs.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxBYm91dFVzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Mahmoud Rayan/source/repos/MVCAssignment01/MVCAssignment01/Views/Home/ContactUs.cshtml]
+[D:/route backend .net/MVC/Session 02/Demo/MVCAssignment01/Views/Home/ContactUs.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxDb250YWN0VXMuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Mahmoud Rayan/source/repos/MVCAssignment01/MVCAssignment01/Views/Home/Index.cshtml]
+[D:/route backend .net/MVC/Session 02/Demo/MVCAssignment01/Views/Home/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Mahmoud Rayan/source/repos/MVCAssignment01/MVCAssignment01/Views/Home/Privacy.cshtml]
+[D:/route backend .net/MVC/Session 02/Demo/MVCAssignment01/Views/Home/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Mahmoud Rayan/source/repos/MVCAssignment01/MVCAssignment01/Views/Shared/_Layout.cshtml]
+[D:/route backend .net/MVC/Session 02/Demo/MVCAssignment01/Views/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
